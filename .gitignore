@@ -1,0 +1,38 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+.env/
+
+# Mac OS files
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Environment variables
+.env
+*.env
+
+# Streamlit specific
+.streamlit/secrets.toml
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# PDF uploads or temp parsing files
+uploads/
+*.pdf
