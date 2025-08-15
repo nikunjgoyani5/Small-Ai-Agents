@@ -15,7 +15,9 @@ logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(
 logger = logging.getLogger(__name__)
 
 # Hardcoded OpenAI API key
-OPENAI_API_KEY = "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"
+from dotenv import load_dotenv
+load_dotenv()
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 
 def generate_image_with_dalle(prompt, size="1024x1024", quality="standard", style="vivid"):
     """Generate image using OpenAI DALL-E 3"""

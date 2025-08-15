@@ -12,8 +12,10 @@ import os
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
-# Hardcoded OpenAI API key
-OPENAI_API_KEY = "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"
+# OpenAI API key from environment variable
+from dotenv import load_dotenv
+load_dotenv()
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 
 # Page configuration
 st.set_page_config(
