@@ -1,0 +1,41 @@
+# Ignore operating system files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.iml
+
+# Ignore build and compilation files
+node_modules/
+build/
+dist/
+target/
+__pycache__/
+sample_data/
+
+# Ignore logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Ignore configuration files
+config.json
+config.xml
+
+# Ignore binary files
+*.exe
+*.bin
+*.zip
+*.rar
+*.tar
+*.gz
+*.bz2
+
+# Ignore miscellaneous files
+.env
+*.env
+*.lock
+*.pid
+*.seed
